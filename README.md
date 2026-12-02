@@ -1,4 +1,4 @@
-# Systems Engineer Portfolio — Mohamed Ersath
+# IT Infrastructure Engineer Portfolio — Mohamed Ersath
 
 A single-page portfolio site: one self-contained HTML file, no build step, no framework.
 
